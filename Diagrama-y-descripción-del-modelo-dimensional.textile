@@ -1,4 +1,5 @@
 USE Estudiante_1;
+
 CREATE TABLE Cliente (
 ID_Cliente INT,
 Cliente_Factura INT,
@@ -7,7 +8,8 @@ Categoria VARCHAR(255),
 Codigo_postal VARCHAR(255),
 Contacto_principal VARCHAR(255),
 PRIMARY KEY(ID_cliente)
- );
+);
+
  CREATE TABLE Fecha (
  Fecha datetime,
  Dia tinyint,
@@ -16,6 +18,7 @@ PRIMARY KEY(ID_cliente)
  Numero_semana_ISO tinyint,
  PRIMARY KEY(Fecha)
  );
+
  CREATE TABLE Hecho_Movimiento (
  Fecha_movimiento datetime,
  ID_producto smallint,
@@ -25,6 +28,7 @@ PRIMARY KEY(ID_cliente)
  Cantidad int,
  PRIMARY KEY(ID_producto, ID_Proveedor, ID_Cliente, ID_Tipo_transaccion, Fecha_movimiento)
  );
+
  CREATE TABLE Proveedor (
  ID_Proveedor int,
  Nombre varchar(20),
@@ -35,6 +39,7 @@ PRIMARY KEY(ID_cliente)
  Codigo_postal int,
  PRIMARY KEY(ID_Proveedor)
  );
+
 CREATE TABLE Producto (
  ID_Producto smallint,
  Nombre varchar(100),
@@ -49,6 +54,7 @@ CREATE TABLE Producto (
  Precio_unitario float,
  PRIMARY KEY(ID_Producto)
  );
+
  CREATE TABLE TipoTransaccion (
  ID_Tipo_transaccion tinyint,
  Tipo varchar(20),
