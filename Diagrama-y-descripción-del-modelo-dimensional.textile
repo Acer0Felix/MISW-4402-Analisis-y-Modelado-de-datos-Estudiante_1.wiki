@@ -9,54 +9,53 @@ Codigo_postal VARCHAR(255),
 Contacto_principal VARCHAR(255),
 PRIMARY KEY(ID_cliente)
 );
+CREATE TABLE Fecha (
+Fecha datetime,
+Dia tinyint,
+Mes varchar(20),
+Anio smallint,
+Numero_semana_ISO tinyint,
+PRIMARY KEY(Fecha)
+);
 
- CREATE TABLE Fecha (
- Fecha datetime,
- Dia tinyint,
- Mes varchar(20),
- Anio smallint,
- Numero_semana_ISO tinyint,
- PRIMARY KEY(Fecha)
- );
+CREATE TABLE Hecho_Movimiento (
+Fecha_movimiento datetime,
+ID_producto smallint,
+ID_Proveedor int,
+ID_Cliente int,
+ID_Tipo_transaccion smallint,
+Cantidad int,
+PRIMARY KEY(ID_producto, ID_Proveedor, ID_Cliente, ID_Tipo_transaccion, Fecha_movimiento)
+);
 
- CREATE TABLE Hecho_Movimiento (
- Fecha_movimiento datetime,
- ID_producto smallint,
- ID_Proveedor int,
- ID_Cliente int,
- ID_Tipo_transaccion smallint,
- Cantidad int,
- PRIMARY KEY(ID_producto, ID_Proveedor, ID_Cliente, ID_Tipo_transaccion, Fecha_movimiento)
- );
-
- CREATE TABLE Proveedor (
- ID_Proveedor int,
- Nombre varchar(20),
- Categoria varchar(20),
- Contacto_principal varchar(30),
- Referencia varchar(30),
- Dias_pago int,
- Codigo_postal int,
- PRIMARY KEY(ID_Proveedor)
- );
+CREATE TABLE Proveedor (
+ID_Proveedor int,
+Nombre varchar(20),
+Categoria varchar(20),
+Contacto_principal varchar(30),
+Referencia varchar(30),
+Dias_pago int,
+Codigo_postal int,
+PRIMARY KEY(ID_Proveedor)
+);
 
 CREATE TABLE Producto (
- ID_Producto smallint,
- Nombre varchar(100),
- Marca varchar(30),
- Paquete_de_compra varchar(20),
- Color varchar(10),
- Necesita_refrigeracion boolean,
- Dias_tiempo_entrega smallint,
- cantidad_por_salida int,
- Precio_minorista_recomendado float,
- Paquete_de_venta varchar(20),
- Precio_unitario float,
- PRIMARY KEY(ID_Producto)
- );
+ID_Producto smallint,
+Nombre varchar(100),
+Marca varchar(30),
+Paquete_de_compra varchar(20),
+Color varchar(10),
+Necesita_refrigeracion boolean,
+Dias_tiempo_entrega smallint,
+cantidad_por_salida int,
+Precio_minorista_recomendado float,
+Paquete_de_venta varchar(20),
+Precio_unitario float,
+PRIMARY KEY(ID_Producto)
+);
 
- CREATE TABLE TipoTransaccion (
- ID_Tipo_transaccion tinyint,
- Tipo varchar(20),
- PRIMARY KEY(ID_Tipo_transaccion)
- );
+CREATE TABLE TipoTransaccion (
+ID_Tipo_transaccion tinyint,
+Tipo varchar(20),
+PRIMARY KEY(ID_Tipo_transaccion)
+);
