@@ -60,4 +60,4 @@ Tipo varchar(20),
 PRIMARY KEY(ID_Tipo_transaccion)
 );
 
-![Modelo](https://user-images.githubusercontent.com/78777332/176356860-b80150df-7f64-49a5-8e74-ee8d71889ca5.png)
+![Modelo](!https://user-images.githubusercontent.com/78777332/176356860-b80150df-7f64-49a5-8e74-ee8d71889ca5.png(Modelo)!)
