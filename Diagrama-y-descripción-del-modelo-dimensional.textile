@@ -59,3 +59,6 @@ ID_Tipo_transaccion tinyint,
 Tipo varchar(20),
 PRIMARY KEY(ID_Tipo_transaccion)
 );
+
+
+![Modelo](https://user-images.githubusercontent.com/78777332/176356109-4ef2eba2-eb30-4c4b-a06f-4479134fab07.png)
